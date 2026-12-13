@@ -17,6 +17,7 @@ Here's what I'm tinkering with:
 
 <p align="center">
   <samp>
+    <a href="mailto:business@syeraalfaridzi.me">email</a> .
     <a href="https://www.linkedin.com/in/syera-al-faridzi/">linkedin</a> .
     <a href="https://www.instagram.com/alfrdzqt/">instagram</a>
   </samp>
