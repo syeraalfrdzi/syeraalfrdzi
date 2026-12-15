@@ -22,3 +22,9 @@ Here's what I'm tinkering with:
     <a href="https://www.instagram.com/alfrdzqt/">instagram</a>
   </samp>
 </p>
+
+<p align="left">
+  <a href="https://academy.claude.com/verify/f01a596b89a4a3213f85f982f18edb21">
+    <img alt="AI Fluency: Framework and foundations, verified completion badge from Claude Academy" src="assets/ai-fluency.svg" width="100" />
+  </a>
+</p>
